@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maleesha Jayasingha | UI/UX Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+            /* Modern Mesh Gradient Background */
+            background-image:
+                radial-gradient(at 0% 0%, hsla(210, 100%, 93%, 1) 0, transparent 50%),
+                radial-gradient(at 50% 0%, hsla(225, 100%, 90%, 1) 0, transparent 50%),
+                radial-gradient(at 100% 0%, hsla(260, 100%, 95%, 1) 0, transparent 50%),
+                radial-gradient(at 50% 100%, hsla(210, 100%, 95%, 1) 0, transparent 50%);
+            background-attachment: fixed;
+        }
+
+        .blob {
+            position: fixed;
+            width: 500px;
+            height: 500px;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.1) 0%, rgba(147, 51, 234, 0.1) 100%);
+            filter: blur(80px);
+            border-radius: 50%;
+            z-index: -1;
+            animation: move 20s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translate(-10%, -10%);
+            }
+
+            to {
+                transform: translate(20%, 20%);
+            }
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .project-card {
+            background: rgba(255, 255, 255, 0.9);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 40px 80px -15px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(37, 99, 235, 0.3);
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+        }
+
+        .nav-link:hover {
+            color: #0338a9;
+        }
+
+        .screenshot-img {
+            object-fit: cover;
+            object-position: center top;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 border-b border-slate-100 glass">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tighter text-blue-600">MJ.</span>
+            <div class="hidden md:flex space-x-8 text-sm font-semibold">
+                <a href="#about" class="nav-link transition">About</a>
+                <a href="#projects" class="nav-link transition">Works</a>
+                <a href="#contact" class="nav-link transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="about" class="pt-32 pb-20 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <div
+                    class="inline-block px-3 py-1 bg-blue-50 text-blue-600 text-xs font-bold rounded-full mb-4 tracking-wider uppercase">
+                    UI/UX & IT Undergraduate</div>
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight">Maleesha Jayasingha</h1>
+                <p class="text-xl text-slate-600 leading-relaxed mb-8">
+                    Hello! I’m Maleesha Jayasingha, a UI/UX Designer with 1 year of experience in designing
+                    user-friendly and modern digital interfaces
+                    and final-year BSc(Hons) Information Technology undergraduate.
+
+                    I enjoy designing simple, user-friendly interfaces that solve real-world problems. I focus on
+                    usability, accessibility,
+                    and clean visual design, especially for non-technical users.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="mailto:maleeshapiumini0197@gmail.com"
+                        class="bg-blue-600 text-white px-8 py-3 rounded-full font-bold hover:bg-blue-700 transition shadow-lg shadow-blue-200">Get
+                        In Touch</a>
+                    <div class="flex items-center gap-5 px-4">
+                        <a href="https://github.com/maleesha01" target="_blank"
+                            class="text-2xl text-slate-400 hover:text-slate-900 transition"><i
+                                class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/maleesha-piumini-620b4128b/" target="_blank"
+                            class="text-2xl text-slate-400 hover:text-blue-600 transition"><i
+                                class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="relative group">
+                <div
+                    class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-1000">
+                </div>
+                <img src="./images/Untitled-3n.png" alt="Maleesha"
+                    class="relative w-72 h-72 md:w-96 md:h-96 object-cover rounded-2xl shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex justify-between items-end mb-16">
+                <div>
+                    <h2 class="text-4xl font-bold mb-2">Portfolio Showcase</h2>
+                    <p class="text-slate-500">A collection of systems designed with focus on usability.</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Project: Kaishi-meet (UPDATED IMAGE) -->
+                <div class="project-card border border-slate-100 rounded-3xl p-6 bg-slate-50">
+                    <div
+                        class="h-48 bg-purple-100 rounded-2xl mb-6 flex items-center justify-center overflow-hidden border border-slate-100">
+                        <img src="./images/Screenshot (1686).png" alt="Kaishi Meet Screenshot" class="screenshot-img">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Kaishi-meet</h3>
+                    <p class="text-slate-600 mb-4 text-sm leading-relaxed">A modern video conferencing interface
+                        designed for seamless collaboration and meeting management.</p>
+                    <div class="flex gap-2 mb-6">
+                        <span
+                            class="text-[10px] font-bold px-2 py-1 bg-purple-50 text-purple-600 rounded uppercase">Meeting
+                            App</span>
+                        <span
+                            class="text-[10px] font-bold px-2 py-1 bg-purple-50 text-purple-600 rounded uppercase">Figma</span>
+                    </div>
+                    <a href="https://www.figma.com/design/DLy4evVUapJcu0vFb5YP9g/Kaishi-meet?node-id=0-1&p=f&t=M7Hx46gnKOj2NLb2-0"
+                        target="_blank"
+                        class="text-blue-600 font-bold hover:underline inline-flex items-center gap-2 text-sm transition">Prototype
+                        <i class="fa-solid fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Project: ChatInPay (UPDATED IMAGE) -->
+                <!-- Project: ChatInPay -->
+
+                <!-- ================= PROJECT CARD ================= -->
+
+                <div class="project-card border border-slate-100 rounded-3xl p-6 bg-slate-50">
+
+                    <div class="border border-slate-100 rounded-3xl p-6 bg-slate-50">
+
+                        <!-- Image -->
+                        <div
+                            class="h-48 bg-purple-100 rounded-2xl mb-6 flex items-center justify-center overflow-hidden border border-slate-100">
+                            <img src="./images/Screenshot (1690).png" alt="ChatInPay App Screenshot"
+                                class="screenshot-img">
+                        </div>
+
+                        <!-- Title -->
+                        <h3 class="text-xl font-bold mb-2">ChatInPay App</h3>
+
+                        <!-- Description -->
+                        <p class="text-slate-600 mb-4 text-sm leading-relaxed">
+                            A secure fintech dashboard focusing on transaction transparency and trust-based mobile
+                            payments.
+                        </p>
+
+                        <!-- Tags -->
+                        <div class="flex gap-2 mb-6">
+                            <span class="text-[10px] font-bold px-2 py-1 bg-blue-50 text-blue-600 rounded uppercase">
+                                Fintech App
+                            </span>
+
+                            <span class="text-[10px] font-bold px-2 py-1 bg-blue-50 text-blue-600 rounded uppercase">
+                                Figma
+                            </span>
+                        </div>
+
+                        <!-- Buttons -->
+                        <div class="flex items-center gap-6">
+
+                            <!-- Prototype -->
+                            <a href="https://www.figma.com/design/FuXUwRHwBJSQV1eotC5E9j/Payment-gateway-system?node-id=0-1"
+                                target="_blank"
+                                class="text-blue-600 font-bold hover:underline inline-flex items-center gap-2 text-sm">
+                                Prototype
+                                <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            </a>
+
+                            <!-- Video Button -->
+                            <button onclick="openVideo()"
+                                class="text-red-500 font-bold hover:underline inline-flex items-center gap-2 text-sm">
+                                Video
+                                <i class="fa-solid fa-play text-[10px]"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ================= VIDEO MODAL ================= -->
+                <div id="videoModal" class="fixed inset-0 bg-black/70 hidden items-center justify-center z-50">
+
+                    <div class="bg-white rounded-2xl p-4 w-[90%] max-w-3xl relative">
+
+                        <!-- Close Button -->
+                        <button onclick="closeVideo()" class="absolute top-2 right-3 text-black text-xl font-bold">
+                            ✕
+                        </button>
+
+                        <!-- Video 
+                        <video id="chatVideo" controls class="w-full rounded-xl">
+                            <source src="./videos/chat in pay demo.mp4" type="video/mp4"> Your browser does not support
+                            video tag.
+                        </video> -->
+
+                        <!-- Google Drive Video-->
+                        <iframe id="chatVideo" class="w-full h-[400px] rounded-xl"
+                            src="https://drive.google.com/file/d/1glhHBlFdhfSAbLVAOk6VLoZLE7Pv7xqA/view?usp=drive_link"
+                            allow="autoplay">
+                        </iframe>
+
+
+                    </div>
+                </div>
+
+                <!-- ================= SCRIPT ================= -->
+                <script>
+                    function openVideo() {
+                        const modal = document.getElementById("videoModal");
+                        const video = document.getElementById("chatVideo");
+
+                        modal.classList.remove("hidden");
+                        modal.classList.add("flex");
+
+                        video.currentTime = 0;
+                        video.play();
+                    }
+
+                    function closeVideo() {
+                        const modal = document.getElementById("videoModal");
+                        const video = document.getElementById("chatVideo");
+
+                        modal.classList.add("hidden");
+                        modal.classList.remove("flex");
+
+                        video.pause();
+                    }
+
+                    // click outside to close
+                    window.onclick = function (event) {
+                        const modal = document.getElementById("videoModal");
+                        if (event.target === modal) {
+                            closeVideo();
+                        }
+                    }
+                </script>
+
+                <!-- Project: Seahomenet (UPDATED IMAGE) -->
+                <div class="project-card border border-slate-100 rounded-3xl p-6 bg-slate-50">
+                    <div
+                        class="h-48 bg-indigo-100 rounded-2xl mb-6 flex items-center justify-center overflow-hidden border border-slate-100">
+                        <img src="./images/Screenshot (1691).png" alt="Seahomenet Screenshot" class="screenshot-img">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Seahomenet</h3>
+                    <p class="text-slate-600 mb-4 text-sm leading-relaxed">Network monitoring and home connectivity
+                        system designed for streamlined property and network management.</p>
+                    <div class="flex gap-2 mb-6">
+                        <span
+                            class="text-[10px] font-bold px-2 py-1 bg-indigo-50 text-indigo-600 rounded uppercase">Dashboard</span>
+                    </div>
+                    <a href="https://www.figma.com/design/VMXbP6sOzWWdByBMgQAvV9/Seahomenet" target="_blank"
+                        class="text-blue-600 font-bold hover:underline inline-flex items-center gap-2 text-sm transition">View
+                        Design <i class="fa-solid fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Project: Agrarian Management -->
+                <div class="project-card border border-slate-100 rounded-3xl p-6 bg-slate-50">
+                    <div
+                        class="h-48 bg-emerald-100 rounded-2xl mb-6 flex items-center justify-center overflow-hidden border border-slate-100">
+                        <img src="./images/Screenshot (1684).png" alt="Agrarian System Screenshot"
+                            class="screenshot-img">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Agrarian System</h3>
+                    <p class="text-slate-600 mb-4 text-sm leading-relaxed">Individual project helping farmers
+                        identify
+                        crop diseases and manage insurance plans.</p>
+                    <a href="https://github.com/maleesha01/Web-based-agrarian-management-system1" target="_blank"
+                        class="text-blue-600 font-bold hover:underline inline-flex items-center gap-2 text-sm transition">Source
+                        Code <i class="fa-solid fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Project: IT Company System -->
+                <div class="project-card border border-slate-100 rounded-3xl p-6 bg-slate-50">
+                    <div
+                        class="h-48 bg-slate-200 rounded-2xl mb-6 flex items-center justify-center overflow-hidden border border-slate-100">
+                        <img src="./images/Screenshot (1682).png" alt="Company Website Screenshot"
+                            class="screenshot-img">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Internal HR System</h3>
+                    <p class="text-slate-600 mb-4 text-sm leading-relaxed">Streamlined employee and department
+                        management for large-scale IT operations.</p>
+                    <a href="https://www.figma.com/design/UpFNK2mFJoVoLZRiYrnZCp/Untitled" target="_blank"
+                        class="text-blue-600 font-bold hover:underline inline-flex items-center gap-2 text-sm transition">View
+                        Case <i class="fa-solid fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Project: Restaurant System -->
+                <div class="project-card border border-slate-100 rounded-3xl p-6 bg-slate-50">
+                    <div
+                        class="h-48 bg-orange-100 rounded-2xl mb-6 flex items-center justify-center overflow-hidden border border-slate-100">
+                        <img src="./images/Screenshot (1683).png" alt="Restaurant UI Screenshot" class="screenshot-img">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Restaurant UI</h3>
+                    <p class="text-slate-600 mb-4 text-sm leading-relaxed">A fast-paced order management interface
+                        for
+                        busy kitchen and staff environments.</p>
+                    <a href="https://www.figma.com/proto/9YZoh3SUCv5f3QP8RXd8Yn/Untitled" target="_blank"
+                        class="text-blue-600 font-bold hover:underline inline-flex items-center gap-2 text-sm transition">Live
+                        Demo <i class="fa-solid fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-6 italic font-serif">Let's connect.</h2>
+            <p class="text-slate-400 mb-12 text-lg">Always looking for collaboration on UI/UX projects and Frontend
+                development.</p>
+
+            <a href="mailto:maleeshapiumini0197@gmail.com"
+                class="text-2xl md:text-3xl font-light hover:text-blue-400 transition break-all border-b border-slate-800 pb-2">
+                maleeshapiumini0197@gmail.com
+            </a>
+
+            <div class="mt-16 flex justify-center gap-8">
+                <a href="https://www.linkedin.com/in/maleesha-piumini-620b4128b/" target="_blank"
+                    class="text-slate-400 hover:text-white transition uppercase text-xs tracking-widest font-bold">LinkedIn</a>
+                <a href="https://github.com/maleesha01" target="_blank"
+                    class="text-slate-400 hover:text-white transition uppercase text-xs tracking-widest font-bold">GitHub</a>
+            </div>
+            <p class="mt-20 text-[10px] text-slate-600 uppercase tracking-[0.3em]">Built for Maleesha Jayasingha • 2024
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
